@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Raw data and generated databases / artifacts
+data/raw/*
+!data/raw/.gitkeep
+data/*.db
+data/*.sqlite
+data/*.parquet
+artifacts/
+*.joblib
+*.pkl
+
+# Kaggle credentials & secrets
+.env
+kaggle.json
+.kaggle/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
